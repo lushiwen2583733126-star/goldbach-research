@@ -1,0 +1,6 @@
+A5/A7/B1 single (or merged double) tag t<=25/112, slot in [0.002,0.391]: failures 0 []
+B3 v in [1/4,33/128] at the claimed level: failures 0 methods {'5.2': 5032, 'trivial': 675, '3.2': 12}
+B3 with level raised by 0.002: failures 43 of 1835 [(0.25642, [0.252, 0.252], [0.4954, 0.0005]), (0.2551, [], [0.2541, 0.2538, 0.4921])]
+B3 with level raised by 0.005: failures 264 of 1835 [(0.25524, [], [0.2541, 0.2543, 0.4915]), (0.25616, [], [0.2524, 0.2553, 0.4924])]
+B3 with level raised by 0.01: failures 564 of 1835 [(0.2574, [], [0.2561, 0.2518, 0.4921]), (0.2574, [0.2531, 0.2543], [0.4921, 0.0005])]
+B4 switched sequence (d_x>=0.569): failures 0

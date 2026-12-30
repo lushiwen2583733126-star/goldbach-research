@@ -1,0 +1,89 @@
+=== 1   Taylor models, results from notes II and III ===
+C                               [2.9302163648263, 2.9302163648264]
+exp(-gamma)                     [0.5614594835668, 0.5614594835669]
+D0                              [3.6651629274966, 3.6651629274967]
+U0                              [4.1864411748256, 4.1864411748257]
+II failure                      [1.5645418738161, 1.5645418738162]
+II F margin                     [0.0053238608536, 0.0053238608537]
+II pointwise                    [10.0726246810849, 10.0726246810850]
+III classical                   [5.4867059763601, 5.4867059763602]
+D                               [3.8329896711055, 3.8329896711056]
+U                               [4.0274232242700, 4.0274232242701]
+H                               [3.4420017170353, 3.4420017170354]
+III no reciprocity              [4.2831099469202, 4.2831099469203]
+III H bound                     [4.1688449410200, 4.1688449410201]
+delta H                         [0.0019431301626, 0.0019431301627]
+H*                              [3.4400585868727, 3.4400585868728]
+III extended                    [4.1643607795444, 4.1643607795445]
+III failure                     [1.7116915119727, 1.7116915119728]
+III energy                      [0.0955095008995, 0.0955095008996]
+III F margin                    [0.1731506044625, 0.1731506044626]
+parity +                        [1.9710022266081, 1.9710022266082]
+parity -                        [0.6059421412066, 0.6059421412067]
+D(a)                            [4.8679661967984, 4.8679661967985]
+R                               [3.9284508661470, 3.9284508661471]
+V                               [0.2593854765797, 0.2593854765798]
+III signed margin               [0.0472140946329, 0.0472140946330]
+signed major constant           [-0.0001052222222, -0.0001052222221]
+=== 2   Fourth note, two marks ===
+D increment                     [0.0076740368204, 0.0076740368205]
+U and H decrease                [0.0075915908001, 0.0075915908002]
+D(a) increment                  [0.0063363549854, 0.0063363549855]
+R decrease                      [0.0006688409175, 0.0006688409176]
+extra square integral           [0.0001318007156, 0.0001318007157]
+H double                        [3.4324669960725, 3.4324669960726]
+D double                        [3.8406637079259, 3.8406637079260]
+U double                        [4.0198316334699, 4.0198316334700]
+T bound double                  [4.1465208761432, 4.1465208761433]
+T<=1.56 gives F                 [0.1808246412829, 0.1808246412830]
+T failure y=1.3155              [1.7185819215401, 1.7185819215402]
+T failure y=1.318               [1.7185895123386, 1.7185895123387]
+T failure y=1.3185              [1.7185897006123, 1.7185897006124]
+T failure y=1.319               [1.7185894460492, 1.7185894460493]
+without L threshold             [0.3107099373371, 0.3107099373372]
+D(a) double                     [4.8743025517838, 4.8743025517839]
+R double                        [3.9277820252295, 3.9277820252296]
+same W margin double            [0.0561884389336, 0.0561884389337]
+T cap                           [4.1465208761432, 4.1465208761433]
+T failure lower                 [1.7185897006123, 1.7185897006124]
+composite average threshold     [1.3107099373371, 1.3107099373372]
+=== 3   Fourth note, signed test ===
+saving on left                  [0.0065366773523, 0.0065366773524]
+saving on right                 [0.0032289726293, 0.0032289726294]
+extra R saving                  [0.0043222414827, 0.0043222414828]
+triple saving                   [0.0097656499817, 0.0097656499818]
+D(a) improved                   [4.8743025517838, 4.8743025517839]
+R improved                      [3.9234597837468, 3.9234597837469]
+ordinary lower                  [0.9508427680370, 0.9508427680371]
+triple upper                    [0.8805664376389, 0.8805664376390]
+improved same-W margin          [0.0702763303980, 0.0702763303982]
+margin certified                [0.0702763303980, 0.0702763303982]
+F for 0.07                      [0.0001381651990, 0.0001381651991]
+F for 0.046                     [0.0121381651990, 0.0121381651991]
+upper S(a)                      [4.8902216991985, 4.8902216991986]
+Z threshold                     [4.9445788821819, 4.9445788821820]
+F for 4.9445                    [0.0000394410909, 0.0000394410910]
+Z unreflected                   [4.8821511566099, 4.8821511566100]
+E lower B                       [2.1168320260051, 2.1168320260052]
+=== 4   Exponents and finite controls ===
+A.low/tag 2                             8 vertices
+A.mid/tag 2                             10 vertices
+A.mid/tag 1                             6 vertices
+B3a/standard                            8 vertices
+B3a/critical left                       5 vertices
+B3a/critical right                      4 vertices
+B3a/tag 1                               9 vertices
+B3b/short 1                             8 vertices
+B3b/short 2                             7 vertices
+B3b/medium                              8 vertices
+B3b/third slot split                    9 vertices
+B3b/third slot full modulus             4 vertices
+B4/left                                 8 vertices
+B4/right                                8 vertices
+OK: 14 domains, 102 domain-vertex pairs
+factor shapes, zero and negative W: 590 40 533
+integer positions, strict, surrogate support universe: 136813 993 30629
+repeated-factor witness (N,m,factors): (450, 175, [5, 5, 7])
+distinct extra lifts, reduced-fraction samples: 2496 266760
+negative controls: wrong absolute value (N=452,m=175), negative bin exponent detected
+PASS: arithmetic and finite tests only. No claim of a proof of Goldbach.

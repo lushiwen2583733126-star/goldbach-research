@@ -1,0 +1,10 @@
+#pg[D5　/　文献复核][哪些文献进入了证明，哪些只用于比较]
+== 强化估计实际使用的输入
++ Jared Duker Lichtman，#cite("https://arxiv.org/abs/2309.08522v1")[Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier]，2023 年 8 月 30 日 v1，附录与 Sary Drappeau 合作。核对定义 2.1、命题 3.2（第 9 页）、5.2（第 20 页）和第 3 节的分解。这里只按这份版本评价。#cite("https://arxiv.org/pdf/2505.00653v2#page=28")[Alexandru Pascadi，On the exponents of distribution of primes and smooth numbers]，2025 年 6 月 29 日 v2，第 5.2 节引理 5.6 修正了前文第 6 节的一处问题。固定剩余类的强结论未移用到移动的 $N$。
++ Kaisa Matomäki 与 Xuancheng Shao，#cite("https://arxiv.org/pdf/1512.03213v2#page=30")[Vinogradov’s three primes theorem with almost twin primes]，附录 A 引理 A.1，引用 Friedlander–Iwaniec《Opera de Cribro》定理 12.19–12.20。核对有界良分解系数、筛积和 $s>=2$ 的条件。
++ 常规输入为素数定理、粗糙数定理、上界筛与线性筛、BV、乘法大筛、Siegel–Walfisz、Heath–Brown 与 Vaughan 恒等式及三角和界。C8 的例外处理另用 #cite("https://arxiv.org/pdf/1005.4703#page=2")[Landau–Page 引理 2.1]、经典零点自由区和 #cite("https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/")[Tao 数论讲义定理 62] 的 Siegel 界。
+ 
+== 与加法问题直接相关的近期研究
++ Jiamin Li 与 Jianya Liu，#cite("https://arxiv.org/pdf/2606.05224v2#page=2")[Theorem (1 + 1.9) on the Goldbach Conjecture]，v2 定理 1.1 允许一侧为 $r q$ 且 $r=1$ 或 $r<=q^(0.9)$ 的素数。两位作者 #cite("https://mrc.sdu.edu.cn/info/1018/2193.htm")[11 月 13 日的另一份条件性工作] 仍需狄利克雷 GRH 和额外谱条件之一。
++ Yueer Yang，#cite("https://hexagonmath.org/pdf/2612.07812v1")[The binary Goldbach asymptotic from one-sided bounds for increasing prime pairs]，2026 年 12 月 24 日 v1。定理 1 保留 UH+ 假设。Wren Aquila，#cite("https://hexagonmath.org/pdf/2611.01153v1")[Both Liouville signs at a fixed even total with a prime or semiprime summand]，11 月 27 日 v1 定理 1 所用总体允许半素数，不能直接限制为本稿的反射素数。
++ Yafu Wang，#cite("https://hexagonmath.org/pdf/2612.00686v1")[Exact endpoint bounds and uniform growing-order additive energy for the binary Goldbach exceptional set]，12 月 v1。其对象是例外数及子集能量，本文不采用其中宣称的指数。Abhijith Sai，#cite("https://www.preprints.org/manuscript/202612.0162")[Square-Root Barriers for Binary Prime Problems]，12 月 2 日 v1 定理 1.1 讨论素数图上的随机加权。C5 的构造把左边保留为真素数，右边允许经过筛选的合数。

@@ -1,0 +1,18 @@
+Self-test passed. Basis identities and negative controls checked.
+Power bounds: 267 pieces, depth 17, B=1462413241/1920000000, C* < 4527/10000
+Power bounds: 373 pieces, depth 17, B=6494225783/7680000000, C* < 503/1000
+grid checks 14336
+local identities 6201
+Cross-check passed. The finite examples do not prove an asymptotic estimate.
+Geometry factor ~ 0.59432091970391587149
+Hand comparison B = 7/8 or 19/24.
+Inner only
+  degree=83, pieces=80, depth=13, P/scale >= 0.0000010640017362005572910
+  B = 6494225783/7680000000   (~0.84560231549479166667)
+  C* ~ 0.50255914584862541389  < 503/1000   [exact rational check]
+Inner + outer
+  degree=92, pieces=57, depth=13, P/scale >= 3.4554715593436232981E-7
+  B = 1462413241/1920000000   (~0.76167356302083333333)
+  C* ~ 0.45267853248870019272  < 4527/10000   [exact rational check]
+At C=1/2, deletion threshold > 1/50. Lower estimate ~ 0.020134820490102074864
+PASS. Finite inequalities only. No proof checker for the analytic part.

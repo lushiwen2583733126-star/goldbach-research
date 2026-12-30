@@ -1,0 +1,10 @@
+I. H(0.01,0.0001,1.6), conditional lower bound: 0.00928488421733818
+   critical K for these parameters: 1.60758632265206
+II. C0 between 2.93021636448286 and 2.93021636519042
+    D0, U0 approximately 3.66516292749662 4.18644117482562
+    lower estimate for T under failure: 1.56454187342744
+    conditional margin at 1.56: 0.00532386039894529
+    forced mass above 1.2: 0.00747301216373033
+    upper estimate for T: 10.0726246822659
+    local and cutoff cases: 242717
+PASS: finite checks only. The two sufficient estimates are unproved.

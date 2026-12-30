@@ -1,0 +1,2 @@
+# Historical experiments / 历史实验
+These are earlier, superseded research scripts and drafts, retained as context, not as validated proofs or a standalone reproducibility package. Some scripts assume their original working layout. Use the self-contained verification scripts in drafts/ instead. Third-party downloaded articles are not redistributed; consult the citations in the manuscripts. Internal progress and hashes are omitted.

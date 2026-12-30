@@ -1,0 +1,4 @@
+T0 = 1.336046119295, 289 T0^2/868 = 0.594320920 (draft 0.594321), F(a)=0.964444444 (217/225=0.964444444), F/(2a)=0.212745098 (217/1020=0.212745098)
+outer (deg 92): B = 0.761673563021 exact True (claim 0.761673563021); min P on grid 164.96 at theta=0.20376; certified lower bound 164.78 (>0 proves FT of W >= 0 on all of R); C_* = 0.452679
+inner (deg 83): B = 0.845602315495 exact True (claim 0.845602315495); min P on grid 174.12 at theta=0.20549; certified lower bound 173.98 (>0 proves FT of W >= 0 on all of R); C_* = 0.502559
+hand example: f=(1-2|t|)_+, W=2f(t)-f(t-1)-f(t+1): B_inner=7/8, B_outer=19/24 -> C_* 0.5200 and 0.4705 (draft <0.521, <0.471)

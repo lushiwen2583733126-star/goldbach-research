@@ -1,0 +1,43 @@
+C=J(7)-1                           2.9302163648264   draft 2.9302163648263   diff +9.33e-14
+exp(-gamma)                        0.5614594835669   draft 0.5614594835668   diff +8.52e-14
+D0=2g(7/2)                         3.6651629274966   draft 3.6651629274966   diff +2.04e-14
+U0=2G(7/2)                         4.1864411748256   draft 4.1864411748256   diff +2.40e-14
+II failure (D0/C)^2                1.5645418738162   draft 1.5645418738161   diff +6.44e-14
+D=D(1/7)                           3.8329896711056   draft 3.8329896711055   diff +5.46e-14
+U=U(1/7)                           4.0274232242701   draft 4.0274232242700   diff +8.08e-14
+H=U(mu*)                           3.4420017170354   draft 3.4420017170353   diff +7.19e-14
+Delta H                            0.0019431301627   draft 0.0019431301626   diff +7.06e-14
+H*                                 3.4400585868727   draft 3.4400585868728   diff -9.90e-14
+R (A11)                            3.9284508661471   draft 3.9284508661470   diff +9.19e-14
+V (3-factor j=1 volume)            0.2593854765798   draft 0.2593854765797   diff +9.59e-14
+D(a)                               4.8679661967985   draft 4.8679661967984   diff +6.48e-14
+III signed margin D(a)-R-H*V       0.0472140946330   draft 0.0472140946329   diff +7.77e-14
+C_W                                -0.0001052222221   draft -0.0001052222222   diff +6.58e-14
+J(1/a)+C_W (Z unreflected)         4.8821511566099   draft 4.8821511566099   diff +9.77e-15
+E lower B = g(1/a)-1/2 int G       2.1168320260052   draft 2.1168320260051   diff +8.26e-14
+I_+ (D increment)                  0.0076740368203   draft 0.0076740368204   diff -9.08e-14
+I_- (U,H decrease)                 0.0075915908003   draft 0.0075915908001   diff +2.33e-13
+int_l^a delta_+ dv/v               0.0063363549853   draft 0.0063363549854   diff -8.06e-14
+1/2 int_a^r delta_+ dv/v           0.0006688409175   draft 0.0006688409175   diff +1.66e-14
+D'                                 3.8406637079259   draft 3.8406637079259   diff -3.60e-14
+H' = H*-I_-                        3.4324669960724   draft 3.4324669960725   diff -1.31e-13
+E_* extra square integral          0.0001318007157   draft 0.0001318007156   diff +5.82e-14
+E_0                                0.3682418485262
+III H bound (H^2+E0)/C             4.1688449410200   draft 4.1688449410200   diff +4.44e-14
+IV T bound (H'^2+E0+E*)/C          4.1465208761428   draft 4.1465208761432   diff -3.92e-13
+IV failure y=1.3155                1.7185819215400
+IV failure y=1.3185                1.7185897006122   draft 1.7185897006123   diff -8.62e-14
+III failure y=1.3155               1.7116915119728   draft 1.7116915119727   diff +6.91e-14
+T_+                                1.9710022266081   draft 1.9710022266081   diff +4.66e-15
+T_-                                0.6059421412067   draft 0.6059421412066   diff +7.46e-14
+B3 extra R saving                  0.0043222414827   draft 0.0043222414827   diff +4.06e-14
+   B3 residual sieve parameters in [2.1060, 2.1739] (must lie in [2,3])
+B4 Delta Q (better of two, unordered) 0.0097656499798   draft 0.0097656499817   diff -1.89e-12
+D'_a                               4.8743025517838   draft 4.8743025517838   diff -1.60e-14
+R'                                 3.9234597837468   draft 3.9234597837468   diff +3.46e-14
+B_N lower D'_a-R'                  0.9508427680369   draft 0.9508427680370   diff -5.06e-14
+Q_N upper H'V-dQ                   0.8805664376408   draft 0.8805664376389   diff +1.94e-12
+signed margin 2F+L >=              0.0702763303961   draft 0.0702763303981   diff -1.99e-12
+upper S(a)=U(a)-int_l^a delta_-    4.8902216991984   draft 4.8902216991985   diff -1.10e-13
+Z threshold D'_a+margin            4.9445788821799   draft 4.9445788821819   diff -2.01e-12
+composite margin 4.9445-(J(1/a)+C_W) 0.0623488433901
